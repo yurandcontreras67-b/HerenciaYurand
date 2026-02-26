@@ -1,0 +1,14 @@
+
+from clases.personas import Persona
+
+class Alumnos(Persona):
+
+    def __inf__(self):
+        super().__init__()
+        self.cuenta= ""
+    
+    def leerDatosAlumno(self):
+        self.cuenta= input("Cuenta: ")
+    
+    def mostrarDatosAlumnos(self):
+        print(self.cuenta)
